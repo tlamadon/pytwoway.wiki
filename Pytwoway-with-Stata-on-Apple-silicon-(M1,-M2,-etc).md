@@ -2,7 +2,7 @@
 
 Download and unzip the zip file [leed2way.zip](https://github.com/tlamadon/pytwoway/raw/stata/leed2way.zip)
 
-In stata run, go within the unzip folder and run the following:
+In stata, go within the unzip folder and run the following commands:
 
 ```
 // install python arm64 using default path 

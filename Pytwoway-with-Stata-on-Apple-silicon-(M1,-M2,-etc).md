@@ -1,4 +1,4 @@
-## TLDR
+## Short version
 
 Download and unzip the zip file [leed2way.zip](https://github.com/tlamadon/pytwoway/raw/stata/leed2way.zip)
 

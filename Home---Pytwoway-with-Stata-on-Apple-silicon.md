@@ -1,6 +1,29 @@
-Welcome to the pytwoway wiki!
+## TLDR
 
-## Getting started with using via Stata
+Download and unzip the zip file 
+In stata run the following:
+
+```
+// install python arm64 using default path 
+shell bash Miniforge3-MacOSX-arm64.sh -b
+
+// set the path in stata (uses the default)
+python set exec ~/miniforge3/bin/python
+
+// install pytwoway using pip
+shell ~/miniforge3/bin/pip install pytwoway
+
+// load the fake data I attached
+import delimited "fake_matched_data.csv", clear
+
+// call the homoskedastic fixed effect estimator using the columns of the stata data
+leed2way i j y t
+```
+
+That's it. You should see the Fixed effect variance and covariance estimates and the corrected one. I think in this simulated data they are quite similar. 
+You can easily run the same on any data, just give the columns that are i: worker id, j: firm id, y: earnings and t: time
+
+## Long version
 
 ### Setting up a compatible python 
 
